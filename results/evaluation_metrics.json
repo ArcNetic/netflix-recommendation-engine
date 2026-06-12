@@ -1,0 +1,17 @@
+[
+    {
+        "Model": "SVD Matrix Factorization",
+        "RMSE": 0.9002,
+        "MAP@10": 0.79
+    },
+    {
+        "Model": "Item-Based CF",
+        "RMSE": 0.9909,
+        "MAP@10": 0.7524
+    },
+    {
+        "Model": "Hybrid (0.8 SVD + 0.2 KNN)",
+        "RMSE": 0.8987,
+        "MAP@10": 0.7905
+    }
+]

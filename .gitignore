@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.streamlit/
+data/
+documentation/
+models/
+*.pkl
+*.txt
+*.csv
+.DS_Store
